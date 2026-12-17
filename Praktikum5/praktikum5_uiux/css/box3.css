@@ -1,0 +1,46 @@
+* {
+    box-sizing: border-box;
+}
+
+body {
+    margin: 0;
+    padding: 20px;
+}
+
+.wadah {
+    width: 900px;
+    padding: 12px;
+    border: 1px solid #777777;
+    background-color: #ffffff;
+}
+
+/* setiap baris membersihkan efek float anak-anaknya */
+.baris {
+    overflow: hidden;
+    margin-bottom: 12px;
+}
+
+.baris > div {
+    float: left;
+    border: 1px solid #555555;
+}
+
+/* baris 1 */
+.atas > div { height: 60px; }
+.kuning { width: 20%; margin-right: 1.5%; background-color: #f5eb45; }
+.oranye { width: 78.5%; background-color: #ff6424; }
+
+/* baris 2 */
+.tengah > div { height: 380px; }
+.hijau { width: 20%;  margin-right: 1.5%; background-color: #aede90; }
+.abu   { width: 57%;  margin-right: 1.5%; background-color: #d1d5d9; }
+.biru  { width: 20%;  background-color: #4cd8fb; }
+
+/* baris 3 */
+.footer {
+    clear: both;
+    width: 100%;
+    height: 50px;
+    border: 1px solid #555555;
+    background-color: #1565f5;
+}

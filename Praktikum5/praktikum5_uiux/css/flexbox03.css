@@ -1,0 +1,46 @@
+* {
+    box-sizing: border-box;
+}
+
+body {
+    margin: 0;
+    padding: 30px;
+    background-color: #f4f4f4;
+    font-family: Arial, sans-serif;
+}
+
+.galeri {
+    width: 900px;
+}
+
+/* setiap baris adalah flex container */
+.baris {
+    display: flex;
+    gap: 16px;
+    margin-bottom: 20px;
+}
+
+/* flex: 1 membagi lebar kartu sama rata sesuai jumlah kartu di baris */
+.kartu {
+    flex: 1;
+    margin: 0;
+    overflow: hidden;
+    border: 3px solid #333333;
+    border-radius: 8px;
+    background-color: #e5e5e5;
+}
+
+.kartu img {
+    display: block;
+    width: 100%;
+    object-fit: cover;
+}
+
+.baris-atas img   { height: 200px; }
+.baris-bawah img  { height: 120px; }
+
+.kartu figcaption {
+    padding: 10px 6px;
+    text-align: center;
+    font-size: 16px;
+}

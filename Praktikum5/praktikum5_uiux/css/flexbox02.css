@@ -1,0 +1,48 @@
+* {
+    box-sizing: border-box;
+}
+
+body {
+    margin: 0;
+    font-family: "Times New Roman", serif;
+}
+
+/* wadah utama: header, bagian tengah, footer disusun ke bawah */
+.halaman {
+    display: flex;
+    flex-direction: column;
+    width: 700px;
+    min-height: 100vh;
+}
+
+header,
+footer {
+    display: flex;
+    align-items: center;
+    height: 70px;
+    padding: 0 20px;
+    background-color: #f0e68c;
+}
+
+/* bagian tengah: article, aside, nav berdampingan */
+.tengah {
+    display: flex;
+    flex: 1;
+}
+
+article {
+    flex: 1;
+    padding: 20px;
+}
+
+aside {
+    flex: 0 0 18%;
+    padding: 20px;
+    background-color: #ffc0cb;
+}
+
+nav {
+    flex: 0 0 15%;
+    padding: 20px;
+    background-color: #00dcc8;
+}

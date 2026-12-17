@@ -1,0 +1,40 @@
+* {
+    box-sizing: border-box;
+}
+
+body {
+    margin: 0;
+    padding: 20px;
+}
+
+.wadah {
+    width: 720px;
+    padding: 20px;
+    border: 1px solid #777777;
+}
+
+.header {
+    height: 70px;
+    margin-bottom: 30px;
+    border: 1px solid #333333;
+    background-color: #aede90;
+}
+
+/* overflow: hidden membersihkan efek float pada baris */
+.baris {
+    overflow: hidden;
+    margin-bottom: 20px;
+}
+
+.kecil,
+.besar {
+    height: 130px;
+    border: 1px solid #333333;
+}
+
+.kecil { float: left;  width: 20%; }
+.besar { float: right; width: 75%; }
+
+.kuning { background-color: #f5eb45; }
+.oranye { background-color: #ff6424; }
+.biru   { background-color: #4cd8fb; }
